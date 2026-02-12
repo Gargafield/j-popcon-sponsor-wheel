@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Sponsor Wheel</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="./src/style.scss">
+        
+        <script
+        name="graphics-data-definition"
+        type="application/json+gdd">
+        {
+            "$schema":"https://superflytv.github.io/GraphicsDataDefinition/gdd-meta-schema/v1/schema.json",
+            "title": "Sponsor Wheel",
+            "description":"Description",
+            "type": "object",
+            "gddPlayoutOptions": {
+                "client": {
+                    "dataFormat": "json"
+                }
+            },
+            "properties": {
+                "height": {
+                    "description": "Højden af sponsorhjulet",
+                    "type": "number",
+                    "default": 100,
+                    "minimum": 1,
+                    "maximum": 1080
+                },
+                "bottom": {
+                    "description": "Hvor meget plads der skal være under sponsorhjulet",
+                    "type": "number",
+                    "default": 50,
+                    "minimum": 0,
+                    "maximum": 1080
+                },
+                "background": {
+                    "description": "Farven på baggrunden, html-style (f.eks. transparent eller white)",
+                    "type": "string",
+                    "default": "transparent"
+                },
+                "speed": {
+                    "description": "Hastigheden på rotationen af sponsorhjulet, hvor 1 er normal hastighed",
+                    "type": "number",
+                    "default": 1,
+                    "minimum": 0.1,
+                    "maximum": 10
+                }
+            },
+            "render": {
+                "resolutions": [{ "width": 1920, "height": 1080, "framerate": 50 }]
+            }
+        }
+        </script>
+        <script type="text/javascript">
+        window.gddSchema = JSON.parse(
+            document.querySelector('head > script[name="graphics-data-definition"]')
+            .innerHTML
+        );
+        </script>
+    </head>
+    <body>
+        <main style="width: 1920px; height: 1080px; display: flex; align-items: center;">
+            <div class="graphic" style="position: fixed; opacity: 0; width: 100%; height: 100px; left: 0px; bottom: 50px;">                
+                <img class="sponsor" src="src/animerch.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/bandai-namco.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/bifrost.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/by-retpen.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/camera-film.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/cosplayshop.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/cwm.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/dgi-byen.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/ecg.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/fatima.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/grand.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/icl.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/live-company.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/ncc.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/nyx.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/self-made.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/soeljt-detaljer.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/steadlr.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/toc.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+                <img class="sponsor" src="src/wakuwaku.png" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" />
+            </div>
+        </main>
+
+        <script src="./src/index.js"></script>
+    </body>
+</html>
